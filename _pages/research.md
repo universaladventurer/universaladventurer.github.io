@@ -91,3 +91,22 @@ author_profile: false
     </ul>
   </div>
 </div>
+
+<div class="cv-section" markdown="0">
+  <h2 class="cv-heading"><i class="fas fa-project-diagram cv-icon"></i>Software &amp; Data</h2>
+
+  <div class="cv-entry">
+    <div class="cv-entry-header">
+      <span class="cv-org">Faculty Constellations</span>
+      <span class="cv-location">Interactive visualization</span>
+    </div>
+    <div class="cv-entry-sub">
+      <span class="cv-role">Co-authorship and research-topic maps of faculty at top US departments, built from OpenAlex data</span>
+      <span class="cv-date">2026</span>
+    </div>
+    <ul>
+      <li>Two self-contained interactive network maps: Economics &amp; Finance (11 departments) and Operations Research &amp; Management (12 departments), showing co-authorship links and research topics.</li>
+      <li><a href="/faculty-constellations/" target="_blank">Live maps</a> · <a href="https://github.com/universaladventurer/faculty-constellations" target="_blank">GitHub</a></li>
+    </ul>
+  </div>
+</div>
