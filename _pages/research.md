@@ -25,7 +25,7 @@ Here's what I'm working on, along with projects I've contributed to along the wa
       <span class="cv-location">Book chapter, under review</span>
     </div>
     <div class="cv-entry-sub">
-      <span class="cv-role">with Ben Charoenwong (INSEAD)</span>
+      <span class="cv-role">with Prof. Ben Charoenwong (INSEAD)</span>
       <span class="cv-date">2026</span>
     </div>
   </div>
@@ -40,7 +40,7 @@ Here's what I'm working on, along with projects I've contributed to along the wa
       <span class="cv-location">2025</span>
     </div>
     <div class="cv-entry-sub">
-      <span class="cv-role">with Ben Charoenwong (INSEAD) and Alminas Žaldokas (NUS)</span>
+      <span class="cv-role">with Prof. Ben Charoenwong (INSEAD) and Prof. Alminas Žaldokas (NUS)</span>
     </div>
     <ul>
       <li>I built an end-to-end NLP pipeline on several thousand CNBC CEO interview transcripts, applying the Loughran–McDonald lexicon and a custom event-detection module to produce a multi-feature sentiment and events dataset for econometric analysis of executive communication.</li>
@@ -70,7 +70,7 @@ Here's what I'm working on, along with projects I've contributed to along the wa
       <span class="cv-location">Research assistance</span>
     </div>
     <div class="cv-entry-sub">
-      <span class="cv-role">for Ben Charoenwong (INSEAD)</span>
+      <span class="cv-role">for Prof. Ben Charoenwong (INSEAD)</span>
       <span class="cv-date">2025–2026</span>
     </div>
     <ul>

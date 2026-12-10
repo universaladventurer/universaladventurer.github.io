@@ -43,7 +43,7 @@ You can find my papers and projects on the [Research](/research/) page, and my b
 <div class="alfolio-news" markdown="0">
 <table>
   <tr><td class="news-date">Aug 2026</td><td>I'm starting my Ph.D. in Finance at NUS.</td></tr>
-  <tr><td class="news-date">May 2026</td><td>Spending the summer as an RA for Alminas Žaldokas at NUS.</td></tr>
+  <tr><td class="news-date">May 2026</td><td>Spending the summer as an RA for Prof. Alminas Žaldokas at NUS.</td></tr>
   <tr><td class="news-date">May 2025</td><td>Graduated from Columbia with an M.S. in Applied Mathematics.</td></tr>
   <tr><td class="news-date">Dec 2023</td><td>Graduated from UT Austin with a B.S. in Mathematics and a B.S. in Economics.</td></tr>
 </table>

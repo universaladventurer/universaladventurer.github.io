@@ -23,6 +23,9 @@ main:
   - title: "CV"
     url: /cv/
 
+  - title: "Blog"
+    url: /blog/
+
   # Re-enable once there are portfolio items again
   #- title: "Portfolio"
   #  url: /portfolio/
