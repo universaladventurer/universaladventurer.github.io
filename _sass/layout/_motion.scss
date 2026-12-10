@@ -1,0 +1,74 @@
+/* ==========================================================================
+   MOTION — restrained entrance + scroll-reveal animations.
+   Enabled only when <html> has .motion (set in _includes/head/custom.html,
+   skipped for prefers-reduced-motion). Remove this file's import in
+   assets/css/main.scss + the two includes to revert completely.
+   ========================================================================== */
+
+$motion-ease: cubic-bezier(0.22, 1, 0.36, 1); // easeOutQuint
+$motion-dur: 0.7s;
+$motion-shift: 14px;
+
+html.motion {
+  // Targets: top-level blocks of normal pages (.page__content) and archive pages
+  // (Research, CV use layout: archive), plus each CV/research entry
+  // (.cv-section is skipped as a whole; its heading and entries reveal one by one)
+  .page__content > *:not(.cv-section),
+  .archive > *:not(.cv-section),
+  .cv-section > *,
+  .page__title {
+    opacity: 0;
+    transform: translateY($motion-shift);
+    transition: opacity $motion-dur $motion-ease, transform $motion-dur $motion-ease;
+    transition-delay: var(--motion-delay, 0s);
+    will-change: opacity, transform;
+  }
+
+  .page__content > .is-visible,
+  .archive > .is-visible,
+  .cv-section > .is-visible,
+  .page__title.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  // Profile header: avatar scales in, name gets an underline that draws itself
+  .alfolio-profile {
+    .alfolio-avatar img {
+      opacity: 0;
+      transform: scale(0.94);
+      transition: opacity 0.9s $motion-ease, transform 0.9s $motion-ease,
+                  box-shadow 0.3s;
+    }
+    h1 {
+      position: relative;
+      display: inline-block;
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        height: 2px;
+        width: 100%;
+        background: currentColor;
+        opacity: 0.35;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 1.1s $motion-ease 0.35s;
+      }
+    }
+    &.is-visible {
+      .alfolio-avatar img { opacity: 1; transform: none; }
+      h1::after { transform: scaleX(1); }
+    }
+  }
+}
+
+// Belt and braces: never animate for users who ask the OS not to
+@media (prefers-reduced-motion: reduce) {
+  html.motion * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

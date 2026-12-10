@@ -24,6 +24,7 @@ redirect_from:
     <div class="alfolio-social">
       <a href="https://github.com/universaladventurer" title="GitHub"><i class="fab fa-github"></i></a>
       <a href="https://www.linkedin.com/in/vicishere" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://orcid.org/0009-0000-4008-2934" title="ORCID"><i class="ai ai-orcid"></i></a>
       <a href="mailto:yusang.he@u.nus.edu" title="Email"><i class="fas fa-envelope"></i></a>
     </div>
   </div>
@@ -44,6 +45,6 @@ See the [Research](/research/) page for working papers, or my [CV](/cv/).
   <tr><td class="news-date">Aug 2026</td><td>Joined the National University of Singapore as a Ph.D. student in Finance.</td></tr>
   <tr><td class="news-date">May 2026</td><td>Research Assistant to Prof. Alminas Žaldokas at the National University of Singapore (May – July 2026).</td></tr>
   <tr><td class="news-date">May 2025</td><td>Completed M.S. in Applied Mathematics at Columbia University.</td></tr>
-  <tr><td class="news-date">Dec 2024</td><td>Completed B.S. in Mathematics and B.S. in Economics at UT Austin.</td></tr>
+  <tr><td class="news-date">Dec 2023</td><td>Completed B.S. in Mathematics and B.S. in Economics at UT Austin.</td></tr>
 </table>
 </div>
