@@ -215,38 +215,6 @@ redirect_from:
 </div>
 
 <div class="cv-section" markdown="0">
-  <h2 class="cv-heading"><i class="fas fa-briefcase cv-icon"></i>Professional Experience</h2>
-
-  <div class="cv-entry">
-    <div class="cv-entry-header">
-      <span class="cv-org">Formation Capital Group</span>
-      <span class="cv-location">USA</span>
-    </div>
-    <div class="cv-entry-sub">
-      <span class="cv-role">Investment Banking Intern</span>
-      <span class="cv-date">Jun 2022 – Dec 2023</span>
-    </div>
-    <ul>
-      <li>Drafted <strong>8+ investment teasers</strong>, producing financial projections & valuation narratives.</li>
-    </ul>
-  </div>
-
-  <div class="cv-entry">
-    <div class="cv-entry-header">
-      <span class="cv-org">PwC</span>
-      <span class="cv-location">Beijing, China</span>
-    </div>
-    <div class="cv-entry-sub">
-      <span class="cv-role">Management Consulting Intern</span>
-      <span class="cv-date">Apr – Jun 2020</span>
-    </div>
-    <ul>
-      <li>Delivered analytics-driven revenue optimization plan for a major airline using <strong>2M+ customer records</strong>.</li>
-    </ul>
-  </div>
-</div>
-
-<div class="cv-section" markdown="0">
   <h2 class="cv-heading"><i class="fas fa-users cv-icon"></i>Leadership & Activities</h2>
 
   <div class="cv-entry">
