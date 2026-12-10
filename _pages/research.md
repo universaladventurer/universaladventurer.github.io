@@ -14,6 +14,8 @@ author_profile: false
   - <ul>        = 1–2 sentence abstract, then links: [PDF] [Slides] [SSRN]
 -->
 
+Here's what I'm working on, along with projects I've contributed to along the way.
+
 <div class="cv-section" markdown="0">
   <h2 class="cv-heading"><i class="fas fa-file-alt cv-icon"></i>Working Papers</h2>
 
@@ -41,7 +43,7 @@ author_profile: false
       <span class="cv-role">with Ben Charoenwong (INSEAD) and Alminas Žaldokas (NUS)</span>
     </div>
     <ul>
-      <li>End-to-end NLP pipeline on several thousand CNBC CEO interview transcripts, applying the Loughran–McDonald lexicon and a custom event-detection module to produce a multi-feature sentiment and events dataset for econometric analysis of executive communication.</li>
+      <li>I built an end-to-end NLP pipeline on several thousand CNBC CEO interview transcripts, applying the Loughran–McDonald lexicon and a custom event-detection module to produce a multi-feature sentiment and events dataset for econometric analysis of executive communication.</li>
     </ul>
   </div>
 
@@ -54,7 +56,7 @@ author_profile: false
       <span class="cv-role">supervised by Steven Campbell (Columbia)</span>
     </div>
     <ul>
-      <li>Least Squares Monte Carlo framework with Laguerre polynomial bases for American option pricing; sensitivity analysis of early-exercise boundaries and premiums to volatility, interest rates, and dividend yields.</li>
+      <li>I developed a Least Squares Monte Carlo framework with Laguerre polynomial bases for American option pricing and studied the sensitivity of early-exercise boundaries and premiums to volatility, interest rates, and dividend yields.</li>
     </ul>
   </div>
 </div>
@@ -72,7 +74,7 @@ author_profile: false
       <span class="cv-date">2025–2026</span>
     </div>
     <ul>
-      <li>Constructed a firm-level dataset of TSE Prime and Standard firms under the 2023 price-to-book disclosure initiative, collecting Corporate Governance Reports and extracting structured disclosure data.</li>
+      <li>I constructed a firm-level dataset of TSE Prime and Standard firms under the 2023 price-to-book disclosure initiative, collecting Corporate Governance Reports and extracting structured disclosure data.</li>
     </ul>
   </div>
 
@@ -87,7 +89,7 @@ author_profile: false
     </div>
     <ul>
       <li><em>Economic Modelling</em>, 162, 107675. <a href="https://doi.org/10.1016/j.econmod.2026.107675" target="_blank">doi:10.1016/j.econmod.2026.107675</a></li>
-      <li>Matched EU procurement awards to Orbis firm-level financials across 27 European countries and 5 sectors; built a reproducible pipeline for award deduplication, CPV-to-NACE crosswalking, and ultimate-parent consolidation; computed market concentration, operating margins, and procurement dependency.</li>
+      <li>I matched EU procurement awards to Orbis firm-level financials across 27 European countries and 5 sectors, built a reproducible pipeline for award deduplication, CPV-to-NACE crosswalking, and ultimate-parent consolidation, and computed market concentration, operating margins, and procurement dependency.</li>
     </ul>
   </div>
 </div>

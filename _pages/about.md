@@ -30,11 +30,11 @@ redirect_from:
   </div>
 </div>
 
-I am a Ph.D. student in Finance at the National University of Singapore. Before joining NUS, I received an M.S. in Applied Mathematics from Columbia University and B.S. degrees in Mathematics and Economics from the University of Texas at Austin.
+Hi, I'm Victoria. I'm a Ph.D. student in Finance at the National University of Singapore. Before coming to NUS, I earned an M.S. in Applied Mathematics at Columbia University and B.S. degrees in Mathematics and Economics at UT Austin.
 
-My research interests are in **corporate governance**, **asset pricing**, **industrial organization**, and **financial intermediation**. Methodologically, I work with large-scale text and administrative data, combining natural language processing with causal inference. I have contributed as a research assistant to projects on market concentration in EU public procurement and on corporate governance reform in Japan.
+I'm drawn to questions in **corporate governance**, **asset pricing**, **industrial organization**, and **financial intermediation**. I especially enjoy working with large-scale text and administrative data, and much of my work so far pairs natural language processing with causal inference. As a research assistant, I've helped build the data behind projects on market concentration in EU public procurement and on corporate governance reform in Japan.
 
-See the [Research](/research/) page for working papers, or my [CV](/cv/).
+You can find my papers and projects on the [Research](/research/) page, and my background in my [CV](/cv/). I'm always glad to hear from people with overlapping interests, so feel free to [reach out](mailto:yusang.he@u.nus.edu).
 
 ---
 
@@ -42,9 +42,9 @@ See the [Research](/research/) page for working papers, or my [CV](/cv/).
 
 <div class="alfolio-news" markdown="0">
 <table>
-  <tr><td class="news-date">Aug 2026</td><td>Joined the National University of Singapore as a Ph.D. student in Finance.</td></tr>
-  <tr><td class="news-date">May 2026</td><td>Research Assistant to Prof. Alminas Žaldokas at the National University of Singapore (May – July 2026).</td></tr>
-  <tr><td class="news-date">May 2025</td><td>Completed M.S. in Applied Mathematics at Columbia University.</td></tr>
-  <tr><td class="news-date">Dec 2023</td><td>Completed B.S. in Mathematics and B.S. in Economics at UT Austin.</td></tr>
+  <tr><td class="news-date">Aug 2026</td><td>I'm starting my Ph.D. in Finance at NUS.</td></tr>
+  <tr><td class="news-date">May 2026</td><td>Spending the summer as an RA for Alminas Žaldokas at NUS.</td></tr>
+  <tr><td class="news-date">May 2025</td><td>Graduated from Columbia with an M.S. in Applied Mathematics.</td></tr>
+  <tr><td class="news-date">Dec 2023</td><td>Graduated from UT Austin with a B.S. in Mathematics and a B.S. in Economics.</td></tr>
 </table>
 </div>
